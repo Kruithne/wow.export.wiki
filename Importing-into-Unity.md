@@ -62,7 +62,19 @@ Similar to the method above, we can use Blender to export an FBX object similar 
 ### Other Alternatives
 
 Some members of the community have created packages for Unity that makes the process even better. Some of those alternatives include:
-* [wow.unity](https://github.com/briochie/wow.unity), a project by briochie
+
+#### [wow.unity](https://github.com/briochie/wow.unity) by briochie
+
+wow.unity comes with a custom import post processor that will attempt to automatically create prefabs out of the models you import. It will also create prefabs that contain all doodads for a WMO or ADT object.
+
+**Features include:**
+* Prefab generation
+* Doodad placement
+* Material conversion
+
+Requirements:
+* Unity 2021.3+
+* URP
 
 ## Images/Textures
 
