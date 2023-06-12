@@ -1,7 +1,8 @@
 # Importing into Unity
-## Basic Method: Direct Imports
+## Models, Meshes, and Map Tiles
+### Basic Method: Direct Imports
 
-Out of the box, Unity supports `.obj` file imports via the `ModelImporter`, as well as `.ogg` audio and `.png` textures. All you need to do is drag-and-drop the files into your asset folder, or directly export the files to your Unity project:
+Out of the box, Unity supports `.obj` file imports via the `ModelImporter`. All you need to do is drag-and-drop the files into your asset folder, or directly export the files to your Unity project:
 
 1. Open wow.export
 2. Change your wow.export export directory to a folder in your unity project, eg `[Path to Project]/Assets/wow.export/`
@@ -10,16 +11,16 @@ Out of the box, Unity supports `.obj` file imports via the `ModelImporter`, as w
 
 Unity will automatically detect the new files and import them using it's default stack.
 
-### Pros:
+**Pros:**
 * Easy, no special software or packages required
 
-### Cons:
+**Cons:**
 * Can't take advantage of metadata
 * Does not add doodads to the proper positions for WMOs/ADTs (building and map tiles)
 * Requires a lot of configuration for materials
 * Does not configure the UV2 channel
 
-## Advanced Method: Using Blender Project Files
+### Advanced Method: Using Blender Project Files
 
 wow.export comes with a Blender add-on that can be installed from the hamburger menu on the top right of the application. From there, you can use that importer to add objects to your scene. If importing a WMO or ADT tile, it will automatically place models at the correct coordinates.
 
@@ -30,16 +31,16 @@ Unity can import `.blend` files natively. One possible method of using this appr
 3. Save the Blender project in your Unity project's asset folder, eg `[Path to Project]/Assets/Blender/ironforge.blend`
 4. Drag the objects from your blend file directly into the scene
 
-### Pros:
+**Pros:**
 * Doodads are correctly placed in the scene
 * Changes made in your blend file will automatically be applied in Unity
 
-### Cons:
+**Cons:**
 * Adds another step to your import pipeline
 * Materials most likely require a lot of work to get looking similar to their appearance in-game
 * Blend files can be huge if they are too big, and will require optimization
 
-## Advanced Method: Exporting an FBX via Blender
+### Advanced Method: Exporting an FBX via Blender
 
 Similar to the method above, we can use Blender to export an FBX object similar to what we used in the first step. In fact, under the hood, Unity use's Blender's FBX export methods to generate the objects present in `.blend` files.
 
@@ -49,14 +50,24 @@ Similar to the method above, we can use Blender to export an FBX object similar 
 4. Configure your export to package texture information into the FBX file
 5. Save the FBX file in your Unity project's asset folder, eg `[Path to Project]/Assets/Blender Exports/ironforge.fbx`
 
-### Pros
+**Pros:**
 * Doodads are correctly placed in the scene
 * Your FBX model is now immutable
 
-### Cons
+**Cons:**
 * Adds **two** additional steps to your import pipeline
 * Materials most likely require a lot of work to get looking similar to their appearance in-game
 * Blend files can be huge if they are too big, and will require optimization
 
-## Advanced Method: Using a Unity Package
+### Other Alternatives
+
+## Images/Textures
+
+By default, png file imports are supported. For model and terrain data textures the defaults for 3D projects work great.
+
+Interface files will likely need to have their type changed to "sprite." This will allow you to use [Unity's SpriteEditor](https://docs.unity3d.com/Manual/SpriteEditor.html) package to cut the image up into appropriate sections. You can install this package via the Unity package manager.
+
+## Audio Files
+
+Unity supports ogg files by default.
 
