@@ -61,6 +61,9 @@ Similar to the method above, we can use Blender to export an FBX object similar 
 
 ### Other Alternatives
 
+Some members of the community have created packages for Unity that makes the process even better. Some of those alternatives include:
+* [wow.unity](https://github.com/briochie/wow.unity), a project by briochie
+
 ## Images/Textures
 
 By default, png file imports are supported. For model and terrain data textures the defaults for 3D projects work great.
