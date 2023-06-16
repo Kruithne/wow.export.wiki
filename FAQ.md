@@ -9,7 +9,8 @@ There are a number of reasons this error can occur. Here are the most common fix
 * Update wow.export by clicking the banner shown at the top of the window when the application is launched.
 
 ### For CDN Access:
-* Check your system's firewall access.
+* Double check your internet connection and settings.
+* Check your firewall settings.
 
 ### For Local World of Warcraft Installations:
 * Update World of Warcraft, then run it.
