@@ -77,11 +77,11 @@ Similar to the method above, we can use Blender to export an FBX object similar 
 
 # Images/Textures
 
-png files are supported. For model and terrain data textures, the defaults for 3D projects work great.
+`.png` files are supported. For model and terrain data textures, the defaults for 3D projects work great.
 
 Interface files will likely need to have their type changed to "sprite." This will allow you to use [Unity's SpriteEditor](https://docs.unity3d.com/Manual/SpriteEditor.html) package to cut the image up into appropriate sections. You can install this package via the Unity package manager. After that, you are ready to use it via Unity's various UI packages.
 
 # Audio Files
 
-Unity supports ogg files by default. Simple export the files to your Unity project.
+Unity supports `.ogg` files. Simple export the files to your Unity project.
 
