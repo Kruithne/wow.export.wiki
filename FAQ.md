@@ -16,5 +16,5 @@ There are a number of reasons this error can occur. Here are the most common fix
 * Update World of Warcraft, then run it.
 * Repair your World of Warcraft client via the battle.net app.
 
-### Still Having Issues?
-If you have tried the above and it is still not working, we can help! Please post your entire log file to the #wow-export channel in Discord.
+## I still need help!
+If you are still running into issues or you have questions not answered here, feel free to [join our community Discord server](https://discord.gg/kC3EzAYBtf) and ask in the #wow-export channel.
